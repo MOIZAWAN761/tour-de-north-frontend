@@ -55,10 +55,10 @@ const NotificationsPage = lazy(() => import('../features/notifications/pages/Not
 
 // ── Admin pages ───────────────────────────────
 const AdminDashboard       = lazy(() => import("../features/dashboard/pages/AdminDashBoard"));
-const AdminPlacesPage      = lazy(() => import("@/features/places/pages/admin/AdminPlacesPage"));
+const AdminPlacesPage      = lazy(() => import("../features/places/pages/admin/Adminplacespage"));
 const AdminPlaceDetailPage = lazy(() => import("@/features/places/pages/admin/AdminPlaceDetailPage"));
 const AdminJeepsPage = lazy(
-  () => import("@/features/jeeps/pages/AdminJeepspage"),
+  () => import("../features/jeeps/pages/AdminJeepsPage"),
 );
 const AdminJeepDetailPage = lazy(
   () => import("@/features/jeeps/pages/AdminJeepDetailPage"),
