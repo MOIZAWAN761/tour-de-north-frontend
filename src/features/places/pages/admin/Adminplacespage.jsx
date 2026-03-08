@@ -12,7 +12,7 @@ import { Button }   from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { cn } from "@/lib/utils";
 import { usePermissions } from "@/hooks/usePermissions";
-import PlaceCard, { PlaceListItem } from "../../components/PlaceCard";
+import PlaceCard, { PlaceListItem } from "../../components/Placecard";
 import PlaceFilters from "../../components/Placefilter";
 import PlaceFormSheet   from "../../components/admin/PlaceFormSheet";
 import { useAdminPlaces } from "../../hooks/useAdminPlaces";
