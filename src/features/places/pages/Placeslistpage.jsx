@@ -17,7 +17,7 @@ import {
 } from "@/store/api/placesApi";
 
 import PlaceCard from "../components/PlaceCard";
-import { PlaceListItem } from "../components/PlaceCard";
+import { PlaceListItem } from "../components/Placecard";
 import PlaceFilters from "../components/Placefilter";
 import { usePlaces } from "../hooks/usePlaces";
 
