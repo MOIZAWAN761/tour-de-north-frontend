@@ -29,7 +29,7 @@ const PlaceDetailPage      = lazy(() => import("../features/places/pages/Placede
 const HotelsListPage      = lazy(() => import("@/features/hotels/pages/HotelsListPage"));
 const HotelDetailPage      = lazy(() => import("@/features/hotels/pages/HotelDetailPage"));
 const NearbyHotelPage = lazy(() => import("@/features/hotels/pages/NearbyHotelsPage"));
-const JeepsListPage      = lazy(() => import("@/features/jeeps/pages/JeepslistPage"));
+const JeepsListPage      = lazy(() => import("../features/jeeps/pages/JeepsListPage"));
 const JeepDetailPage      = lazy(() => import("@/features/jeeps/pages/JeepDetailPage"));
 const NearbyJeepsPage = lazy(() => import("@/features/jeeps/pages/NearbyJeepsPage"));
 const LostFoundPage = lazy(() => import("../features/lostFound/pages/LostFoundPage"));
