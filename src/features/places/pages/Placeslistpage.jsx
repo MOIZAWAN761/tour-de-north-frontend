@@ -15,7 +15,9 @@ import {
   useGetTrendingPlacesQuery,
   useGetSavedPlacesQuery,
 } from "@/store/api/placesApi";
-import PlaceCard, { PlaceListItem } from "../components/PlaceCard";
+
+import PlaceCard from "../components/PlaceCard";
+import { PlaceListItem } from "../components/PlaceCard";
 import PlaceFilters from "../components/Placefilter";
 import { usePlaces } from "../hooks/usePlaces";
 
