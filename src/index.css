@@ -1,0 +1,168 @@
+/* ============================================
+   GLOBAL STYLES + THEME TOKENS (Tourism Police)
+   File: src/index.css
+============================================ */
+
+@import "tailwindcss";
+
+/* Fonts (from @fontsource) */
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/poppins/500.css";
+@import "@fontsource/poppins/600.css";
+
+/* Dark mode variant for Tailwind v4 using data-theme */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* --------------------------------------------
+   THEME TOKENS
+-------------------------------------------- */
+@theme {
+  /* Fonts */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Poppins", system-ui, sans-serif;
+
+  /* Light Mode */
+  --color-bg: #ffffff;
+  --color-card: #f8fafc;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+  --color-border: #e2e8f0;
+
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+
+  --color-secondary: #10b981;
+  --color-accent: #f59e0b;
+
+  /* Dark Mode */
+  --color-bg-dark: #0b1220;
+  --color-card-dark: #111827;
+  --color-text-dark: #f1f5f9;
+  --color-muted-dark: #94a3b8;
+  --color-border-dark: #1f2937;
+
+  --color-primary-dark: #3b82f6;
+  --color-primary-hover-dark: #2563eb;
+
+  --color-secondary-dark: #34d399;
+  --color-accent-dark: #fbbf24;
+}
+
+/* --------------------------------------------
+   BASE VARIABLES (switch based on theme)
+-------------------------------------------- */
+@layer base {
+  :root {
+    /* Theme */
+    --bg: var(--color-bg);
+    --card: var(--color-card);
+    --text: var(--color-text);
+    --muted: var(--color-muted);
+    --border: var(--color-border);
+
+    --primary: var(--color-primary);
+    --primary-hover: var(--color-primary-hover);
+
+    --secondary: var(--color-secondary);
+    --accent: var(--color-accent);
+
+    /* Fonts */
+    --font-main: var(--font-sans);
+    --font-heading: var(--font-display);
+  }
+
+  /* Dark Theme */
+  [data-theme="dark"] {
+    --bg: var(--color-bg-dark);
+    --card: var(--color-card-dark);
+    --text: var(--color-text-dark);
+    --muted: var(--color-muted-dark);
+    --border: var(--color-border-dark);
+
+    --primary: var(--color-primary-dark);
+    --primary-hover: var(--color-primary-hover-dark);
+
+    --secondary: var(--color-secondary-dark);
+    --accent: var(--color-accent-dark);
+  }
+
+  /* Global body styles */
+  body {
+    font-family: var(--font-main);
+    background: var(--bg);
+    color: var(--text);
+  }
+}
+
+/* --------------------------------------------
+   UTILITY CLASSES (your style system)
+-------------------------------------------- */
+@layer utilities {
+  /* Backgrounds */
+  .bg-theme {
+    background-color: var(--bg);
+  }
+
+  .bg-card {
+    background-color: var(--card);
+  }
+
+  .bg-primary {
+    background-color: var(--primary);
+  }
+
+  .bg-secondary {
+    background-color: var(--secondary);
+  }
+
+  .bg-accent {
+    background-color: var(--accent);
+  }
+
+  /* Text */
+  .text-theme {
+    color: var(--text);
+  }
+
+  .text-muted {
+    color: var(--muted);
+  }
+
+  .text-primary {
+    color: var(--primary);
+  }
+
+  .text-secondary {
+    color: var(--secondary);
+  }
+
+  .text-accent {
+    color: var(--accent);
+  }
+
+  /* Border */
+  .border-theme {
+    border-color: var(--border);
+  }
+
+  /* Fonts */
+  .font-main {
+    font-family: var(--font-main);
+  }
+
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  /* Buttons */
+  .btn-primary {
+    background-color: var(--primary);
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--primary-hover);
+  }
+}
