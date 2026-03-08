@@ -118,7 +118,7 @@ const AdminNotificationsPage = lazy(() => import('@/features/notifications/pages
 
 
 // ── Superadmin pages ──────────────────────────
-const SuperadminDashboard  = lazy(() => import("@/features/dashboard/pages/SuperadminDashboard"));
+const SuperadminDashboard  = lazy(() => import("../features/dashboard/pages/SuperAdminDashBoard"));
 
        
 
