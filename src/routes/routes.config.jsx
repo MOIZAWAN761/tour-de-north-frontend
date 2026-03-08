@@ -67,7 +67,7 @@ const AdminJeepAuditPage = lazy(
   () => import("@/features/jeeps/pages/AdminJeepAuditPage"),
 );
 const AdminDriversPage = lazy(
-  () => import("@/features/jeeps/pages/AdminDriverspage"),
+  () => import("@/features/jeeps/pages/AdminDriversPage"),
 );
 const AdminDriverDetailPage = lazy(
   () => import("@/features/jeeps/pages/AdminDriverDetailPage"),
