@@ -24,7 +24,7 @@ import ErrorPage       from "@/pages/ErrorPage";
 
 // ── User pages ────────────────────────────────
 const HomePage             = lazy(() => import("@/features/home/pages/HomePage"));
-const PlacesListPage       = lazy(() => import("@/features/places/pages/PlacesListPage"));
+const PlacesListPage       = lazy(() => import("../features/places/pages/Placeslistpage"));
 const PlaceDetailPage      = lazy(() => import("../features/places/pages/Placedetailpage"));
 const HotelsListPage      = lazy(() => import("@/features/hotels/pages/HotelsListPage"));
 const HotelDetailPage      = lazy(() => import("@/features/hotels/pages/HotelDetailPage"));
