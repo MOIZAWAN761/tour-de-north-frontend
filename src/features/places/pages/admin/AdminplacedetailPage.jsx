@@ -24,9 +24,9 @@ import {
 import { FadeSlideIn, StaggerContainer, StaggerItem } from "@/styles/animations/PageTransition";
 import PlaceFormSheet from "../../components/admin/Placeformsheet";
 import SafetyStatusDialog from "../../components/admin/Safetystatusdialog";
-import DeleteConfirmDialog from "../../components/admin/DeleteConfirmDialog";
-import PlaceImagesPanel from "../../components/admin/PlaceImagesPanel";
-import AuditLogPanel from "../../components/admin/AuditLogPanel";
+import DeleteConfirmDialog from "../../components/admin/Deleteconfirmdialog";
+import PlaceImagesPanel from "../../components/admin/Placeimagespanel";
+import AuditLogPanel from "../../components/admin/Auditlogpanel";
 
 // ── Safety status visual config ──────────────────────────────────────────────
 const SAFETY_CONFIG = {
