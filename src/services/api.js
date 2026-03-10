@@ -228,7 +228,7 @@ import { navigate } from "@/utils/navigation";
    AXIOS INSTANCE
 ============================================ */
 const api = axios.create({
-  baseURL: "import.meta.env.VITE_API_BASE_URL",
+  baseURL:  import.meta.env.VITE_API_BASE_URL,    // ✅ correct – uses the actual value,
   headers: { "Content-Type": "application/json" },
   timeout: 15000,
 });
@@ -310,8 +310,8 @@ api.interceptors.response.use(
         }
 
         const { data } = await axios.post(
-          `${import.meta.env.VITE_API_URL}/auth/refresh-token`,
-          { refreshToken }
+          `${import.meta.env.VITE_API_BASE_URL}/auth/refresh-token`,
+          { refreshToken },
         );
 
         const newAccessToken = data.data.accessToken;
@@ -382,8 +382,11 @@ api.interceptors.response.use(
       if (url.includes("/auth/")) {
         console.error(
           "❌ [API] 404 on auth route. Check VITE_API_URL in .env" +
-          "   Called: " + (originalRequest?.baseURL || "") + url + "" +
-          "   Expected: http://localhost:PORT/api"
+            "   Called: " +
+            (originalRequest?.baseURL || "") +
+            url +
+            "" +
+            "   Expected: ${`import.meta.env.VITE_API_BASE_URL`}",
         );
         return Promise.reject(error);
       }
